@@ -1,0 +1,257 @@
+{
+  "data": {
+    "messages_raw": 5574,
+    "messages_deduped": 5159,
+    "spam_share": 0.1244,
+    "train": 4127,
+    "test": 1032,
+    "test_spam": 128
+  },
+  "cv_f1_scam_shield_at_0.5": {
+    "mean": 0.9407,
+    "std": 0.0287
+  },
+  "results": [
+    {
+      "model": "naive_bayes_words",
+      "test_set": "clean",
+      "threshold": 0.5,
+      "precision": 0.9746,
+      "recall": 0.8984,
+      "f1": 0.935,
+      "ham_false_alarm_rate": 0.0033,
+      "pr_auc": 0.9706
+    },
+    {
+      "model": "naive_bayes_words",
+      "test_set": "leetspeak",
+      "threshold": 0.5,
+      "precision": 0.973,
+      "recall": 0.8438,
+      "f1": 0.9038,
+      "ham_false_alarm_rate": 0.0033,
+      "pr_auc": 0.9558
+    },
+    {
+      "model": "naive_bayes_words",
+      "test_set": "homoglyphs",
+      "threshold": 0.5,
+      "precision": 0.9732,
+      "recall": 0.8516,
+      "f1": 0.9083,
+      "ham_false_alarm_rate": 0.0033,
+      "pr_auc": 0.9606
+    },
+    {
+      "model": "naive_bayes_words",
+      "test_set": "spaced_out",
+      "threshold": 0.5,
+      "precision": 0.9735,
+      "recall": 0.8594,
+      "f1": 0.9129,
+      "ham_false_alarm_rate": 0.0033,
+      "pr_auc": 0.9593
+    },
+    {
+      "model": "naive_bayes_words",
+      "test_set": "zero_width",
+      "threshold": 0.5,
+      "precision": 0.9722,
+      "recall": 0.8203,
+      "f1": 0.8898,
+      "ham_false_alarm_rate": 0.0033,
+      "pr_auc": 0.9572
+    },
+    {
+      "model": "naive_bayes_words",
+      "test_set": "mixed",
+      "threshold": 0.5,
+      "precision": 0.9717,
+      "recall": 0.8047,
+      "f1": 0.8803,
+      "ham_false_alarm_rate": 0.0033,
+      "pr_auc": 0.9485
+    },
+    {
+      "model": "logreg_raw_text",
+      "test_set": "clean",
+      "threshold": 0.3561,
+      "precision": 0.9688,
+      "recall": 0.9688,
+      "f1": 0.9688,
+      "ham_false_alarm_rate": 0.0044,
+      "pr_auc": 0.9913
+    },
+    {
+      "model": "logreg_raw_text",
+      "test_set": "leetspeak",
+      "threshold": 0.3561,
+      "precision": 0.9683,
+      "recall": 0.9531,
+      "f1": 0.9606,
+      "ham_false_alarm_rate": 0.0044,
+      "pr_auc": 0.9868
+    },
+    {
+      "model": "logreg_raw_text",
+      "test_set": "homoglyphs",
+      "threshold": 0.3561,
+      "precision": 0.9675,
+      "recall": 0.9297,
+      "f1": 0.9482,
+      "ham_false_alarm_rate": 0.0044,
+      "pr_auc": 0.9828
+    },
+    {
+      "model": "logreg_raw_text",
+      "test_set": "spaced_out",
+      "threshold": 0.3561,
+      "precision": 0.9661,
+      "recall": 0.8906,
+      "f1": 0.9268,
+      "ham_false_alarm_rate": 0.0044,
+      "pr_auc": 0.9792
+    },
+    {
+      "model": "logreg_raw_text",
+      "test_set": "zero_width",
+      "threshold": 0.3561,
+      "precision": 0.9649,
+      "recall": 0.8594,
+      "f1": 0.9091,
+      "ham_false_alarm_rate": 0.0044,
+      "pr_auc": 0.9724
+    },
+    {
+      "model": "logreg_raw_text",
+      "test_set": "mixed",
+      "threshold": 0.3561,
+      "precision": 0.9661,
+      "recall": 0.8906,
+      "f1": 0.9268,
+      "ham_false_alarm_rate": 0.0044,
+      "pr_auc": 0.9694
+    },
+    {
+      "model": "logreg_normalized_signals",
+      "test_set": "clean",
+      "threshold": 0.407,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.9677,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9938
+    },
+    {
+      "model": "logreg_normalized_signals",
+      "test_set": "leetspeak",
+      "threshold": 0.407,
+      "precision": 1.0,
+      "recall": 0.9453,
+      "f1": 0.9719,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9942
+    },
+    {
+      "model": "logreg_normalized_signals",
+      "test_set": "homoglyphs",
+      "threshold": 0.407,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.9677,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9938
+    },
+    {
+      "model": "logreg_normalized_signals",
+      "test_set": "spaced_out",
+      "threshold": 0.407,
+      "precision": 1.0,
+      "recall": 0.9531,
+      "f1": 0.976,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9896
+    },
+    {
+      "model": "logreg_normalized_signals",
+      "test_set": "zero_width",
+      "threshold": 0.407,
+      "precision": 1.0,
+      "recall": 0.9375,
+      "f1": 0.9677,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9938
+    },
+    {
+      "model": "logreg_normalized_signals",
+      "test_set": "mixed",
+      "threshold": 0.407,
+      "precision": 1.0,
+      "recall": 0.9453,
+      "f1": 0.9719,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.992
+    },
+    {
+      "model": "scam_shield_augmented",
+      "test_set": "clean",
+      "threshold": 0.3915,
+      "precision": 1.0,
+      "recall": 0.9609,
+      "f1": 0.9801,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9931
+    },
+    {
+      "model": "scam_shield_augmented",
+      "test_set": "leetspeak",
+      "threshold": 0.3915,
+      "precision": 1.0,
+      "recall": 0.9609,
+      "f1": 0.9801,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9937
+    },
+    {
+      "model": "scam_shield_augmented",
+      "test_set": "homoglyphs",
+      "threshold": 0.3915,
+      "precision": 1.0,
+      "recall": 0.9609,
+      "f1": 0.9801,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9931
+    },
+    {
+      "model": "scam_shield_augmented",
+      "test_set": "spaced_out",
+      "threshold": 0.3915,
+      "precision": 1.0,
+      "recall": 0.9531,
+      "f1": 0.976,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.989
+    },
+    {
+      "model": "scam_shield_augmented",
+      "test_set": "zero_width",
+      "threshold": 0.3915,
+      "precision": 1.0,
+      "recall": 0.9609,
+      "f1": 0.9801,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9931
+    },
+    {
+      "model": "scam_shield_augmented",
+      "test_set": "mixed",
+      "threshold": 0.3915,
+      "precision": 1.0,
+      "recall": 0.9609,
+      "f1": 0.9801,
+      "ham_false_alarm_rate": 0.0,
+      "pr_auc": 0.9911
+    }
+  ],
+  "runtime_seconds": 42.5
+}

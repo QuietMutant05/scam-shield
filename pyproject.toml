@@ -1,0 +1,9 @@
+[project]
+name = "scam-shield"
+version = "0.1.0"
+description = "Spam and scam text detector that stays accurate when scammers disguise their words, with plain-language reasons"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

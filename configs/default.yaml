@@ -1,0 +1,6 @@
+data_path: data/raw/sms.tsv
+seed: 42
+test_size: 0.2
+max_ham_fpr: 0.005   # flag at most 0.5% of genuine messages
+aug_copies: 1        # disguised copies of each training scam
+attack_seed: 7
